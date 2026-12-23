@@ -6,7 +6,7 @@ With Matter turned on (Homebridge `v2.2` or above), the **EV Charger** tile is p
 - shows the charger's live power in watts on the tile (iOS `27` or above)
 - adds a running kWh total to the Home app's **Electricity** view
 
-HomeKit accessories can't send these readings to the Home app, which is why Matter is used. The Car Connected sensor, Charging Schedule switch and Charge Current fan stay on HomeKit.
+HomeKit accessories can't send these readings to the Home app, which is why Matter is used. The Car Connected sensor, Charging Schedule switch, Charger Problem sensor and Charge Current fan stay on HomeKit.
 
 ## The kWh Total
 

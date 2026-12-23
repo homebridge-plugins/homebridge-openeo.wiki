@@ -20,4 +20,4 @@ See the [[Configuration]] page for JSON configuration templates and other option
 
 ## 3. Restart
 
-And voila, your charger *should* be added to your Homebridge instance, with a charge now switch, a Car Connected sensor and a Charging Schedule switch.
+And voila, your charger *should* be added to your Homebridge instance, with an EV Charger outlet, a Car Connected sensor, a Charging Schedule switch and a Charger Problem sensor.
