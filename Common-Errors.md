@@ -14,7 +14,7 @@ curl http://192.168.1.50/getstatus
 
 ### Lost contact with OpenEO charger
 
-The plugin could reach the charger before, and now can't. The tiles show **No Response** until it is back.
+The plugin could reach the charger before, and now can't. The HomeKit tiles show **No Response** until it is back.
 
 - Check the charger is on, and still has the same IP address. A fixed address (a DHCP reservation on your router) stops this happening.
 - If the address is blank, the plugin searches for the charger again after 2 minutes.

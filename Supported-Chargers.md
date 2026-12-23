@@ -23,7 +23,7 @@ To put OpenEO on your charger, follow the instructions on the [OpenEO project pa
 | **Charge Current** | Fan (off by default) | The fan speed is the charging current: 50% is 16 A, 100% is 32 A, and the lowest is 6 A. |
 
 - With Matter turned on, the EV Charger tile comes from Matter instead, with live watts - see [[Energy and Matter]].
-- Each tile can be hidden in the plugin settings.
+- Every tile except EV Charger can be hidden in the plugin settings.
 
 ## How OpenEO Decides to Charge
 
@@ -34,6 +34,6 @@ To put OpenEO on your charger, follow the instructions on the [OpenEO project pa
 
 ## Things to Know
 
-- If the charger can't be reached, its tiles show **No Response** until it is back. The Charger Problem sensor keeps working, so it can tell you.
+- If the charger can't be reached, its HomeKit tiles show **No Response** until it is back. With Matter, the EV Charger tile keeps its last on/off state and its watts go blank. The Charger Problem sensor keeps working, so it can tell you.
 - If you show the Charge Current fan, it shares its on/off with EV Charger. Asking Siri to "turn off all the fans" would then stop charging.
 - OpenEO has no login: anyone on your home network can control the charger. Keep it on a network you trust.
