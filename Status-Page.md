@@ -11,8 +11,8 @@ The page refreshes by itself while it is open.
 
 ## Finding the Charger
 
-- Leave **Charger address** blank and the plugin finds the charger by itself. It first tries `openeo.local`, then asks every address on Homebridge's own network for OpenEO's status page.
+- Leave **Charger address** blank and the plugin finds the charger by itself. It first tries `openeo.local`, then asks the 254 addresses nearest to Homebridge's own for OpenEO's status page. On a bigger network, add the rest under **Extra subnets to search**.
 - If the charger is on another subnet or VLAN, add that subnet under **Extra subnets to search**, for example `192.168.20.0/24`.
-- The **Search** button on the status page does the same search, and lists the chargers it finds. **Use this** puts a charger's address into the settings.
-- The address found is saved. If the charger goes missing for more than 2 minutes, for example because it got a new address, the plugin searches again (at most every 5 minutes).
+- The **Search** button on the status page does the same search, and lists the chargers it finds. For another subnet, type it in the box next to the button. **Use this** saves that charger's address - restart Homebridge afterwards. With an address set, the plugin no longer searches by itself if the address changes.
+- With **Charger address** blank, the address found is remembered. If the charger goes missing for more than 2 minutes, for example because it got a new address, the plugin searches again (at most every 5 minutes).
 - A fixed IP address is still the most reliable choice.
